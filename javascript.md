@@ -27,6 +27,7 @@ $('#example').popover(options)
 | 이름  | 유형 | 기본값 | 설명 |
 | --- | --- | --- | --- |
 | animation  | boolean  | true  | 팝오버에 페이드 전환을 적용합니다.  |
+| backdrop  | boolean or the string `static`  | true  |  배경을 포함합니다. 그렇지 않으면, 클릭 시 모달을 닫지 않는 배경을 위해 `static` 을 명시하세요.  |
 | container  | string | true  | 특정 요소에 팝오버를 붙힙니다. 예: `container: 'body'` 이 옵션은 특히 작동하는 요소 근처 문서흐름에서 팝오버를 위치하는데 유용합니다. - 팝오버가 윈도우가 리사이즈 되는 동안 작동하는 요소로부터 멀리 떠다니는 것을 막아줍니다  |
 
 
