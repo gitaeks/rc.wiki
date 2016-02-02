@@ -1,3 +1,5 @@
+# 모달 modal.js
+
 # 팝오버 popover.js
 어떤 요소에 부가적인 정보를 위해 iPad 의 그것같은 작은 콘텐츠 오버레이를 추가합니다. 제목과 콘텐츠의 길이가 0 인 팝오버는 절대 보여지지 않습니다.
 > #### 플러그인 의존성
@@ -26,3 +28,12 @@ $('#example').popover(options)
 | --- | --- | --- | --- |
 | animation  | boolean  | true  | 팝오버에 페이드 전환을 적용합니다.  |
 | container  | string | true  | 특정 요소에 팝오버를 붙힙니다. 예: `container: 'body'` 이 옵션은 특히 작동하는 요소 근처 문서흐름에서 팝오버를 위치하는데 유용합니다. - 팝오버가 윈도우가 리사이즈 되는 동안 작동하는 요소로부터 멀리 떠다니는 것을 막아줍니다  |
+
+
+# 팝업 popup.js
+
+# 쉬트 sheet.js
+
+# 로더 loader.js
+
+# 피드백 feedback.js
