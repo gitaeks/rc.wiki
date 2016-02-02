@@ -13,3 +13,16 @@ $(function () {
     $('[data-toggle="popover"]').popover()
     })
 ```
+
+## 사용법
+자바스크립트로 팝오버를 설치합니다.
+```
+$('#example').popover(options)
+```
+### 옵션
+옵션은 data 속성이나 자바스크립트로 전해질 수 있다. data 속성은 `data-animation=""` 처럼 `data-`에 옵션명을 덧붙히면 됩니다
+
+| 이름  | 유형 | 기본값 | 설명 |
+| --- | --- | --- | --- |
+| animation  | boolean  | true  | 팝오버에 페이드 전환을 적용합니다.  |
+| container  | string | true  | 특정 요소에 팝오버를 붙힙니다. 예: `container: 'body'` 이 옵션은 특히 작동하는 요소 근처 문서흐름에서 팝오버를 위치하는데 유용합니다. - 팝오버가 윈도우가 리사이즈 되는 동안 작동하는 요소로부터 멀리 떠다니는 것을 막아줍니다  |
